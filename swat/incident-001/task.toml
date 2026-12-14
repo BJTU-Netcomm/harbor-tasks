@@ -1,0 +1,31 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "bjtu-netcomm/swat-incident-001"
+version = "1.0.0"
+description = "SWaT 2019 时序攻击检测：识别 FIT401 传感器读数欺骗攻击及其数据对齐时间窗。"
+authors = []
+keywords = ["swat", "attack-detection", "ics", "timeseries"]
+
+[metadata]
+
+[verifier]
+timeout_sec = 300.0
+environment_mode = "separate"
+collect = []
+
+[verifier.env]
+
+[agent]
+timeout_sec = 3600.0
+
+[environment]
+network_mode = "public"
+build_timeout_sec = 1800.0
+os = "linux"
+mcp_servers = []
+
+[environment.env]
+
+[solution.env]
