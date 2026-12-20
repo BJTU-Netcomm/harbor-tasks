@@ -1,5 +1,5 @@
 # 授权数据（iTrust SWaT/WADI 时序），不公开分发
-**/metrics.csv
+/swat/**/metrics.csv
 
 # OS
 .DS_Store

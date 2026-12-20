@@ -1,0 +1,13 @@
+schema_version = "1.4"
+artifacts = ["/app/answer.json"]
+
+[task]
+name = "bjtu-netcomm/microservice-incident-001"
+version = "1.0.0"
+description = "Online Boutique 性能调查：语义化指标数据，找出 adservice CPU 过载根因。"
+
+[agent]
+timeout_sec = 1800.0
+
+[environment]
+build_timeout_sec = 1800.0
