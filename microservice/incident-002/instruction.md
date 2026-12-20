@@ -2,12 +2,14 @@
 
 分析 Prometheus 原始指标数据，找出性能异常的服务和根因。
 
-数据文件：`/app/raw_metrics.json` —— Prometheus 的原始查询结果（`container_cpu_utilization_ratio` 指标），
-每个 series 含 `metric`（原始 label，如 container_name）和 `values`（时间序列值）。
+数据文件：`/app/raw_metrics.json` —— Prometheus 原始查询结果，
+指标是 `container_cpu_usage_nanoseconds_total`（**原始 CPU 累计计数器，单位纳秒**），
+每个 series 含 `metric`（label：container_name 等）和 `values`（时间序列，值为累计纳秒）。
 
 注意：
-- 这是**原始指标**，没有语义化的服务列名，需要你自己从 label 里识别服务。
-- 不同容器 CPU 利用率不同，需要判断哪个是异常、哪个是正常（如负载生成器天然高 CPU）。
+- 这是**原始累计计数器**，数值本身会一直增长；你需要观察"哪个容器的计数器增长得最快"（即计算 rate / 看斜率），才能判断 CPU 使用高低。
+- 容器名是原始 label（如 container_name="ad"），不是语义化的服务名。
+- 不同容器的 CPU 消耗不同，需要判断哪个是异常、哪个是正常（如负载生成器负载生成器天然有流量开销）。
 
 请分析数据，找出性能异常的服务和根因，写入 `/app/answer.json`：
 ```json
