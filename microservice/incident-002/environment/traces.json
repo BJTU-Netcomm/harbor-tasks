@@ -1,0 +1,730 @@
+{
+  "services": [
+    "ad",
+    "cart",
+    "checkout",
+    "currency",
+    "email",
+    "flagd",
+    "frontend",
+    "frontend-proxy",
+    "frontend-web",
+    "image-provider",
+    "load-generator",
+    "payment",
+    "product-catalog",
+    "quote",
+    "recommendation",
+    "shipping"
+  ],
+  "ad_span_names": [
+    {
+      "name": "GET /metrics",
+      "span_kind": "server"
+    },
+    {
+      "name": "flagd.evaluation.v2.Service/EventStream",
+      "span_kind": "client"
+    },
+    {
+      "name": "flagd.evaluation.v2.Service/ResolveBoolean",
+      "span_kind": "client"
+    },
+    {
+      "name": "getAdsByCategory",
+      "span_kind": "internal"
+    },
+    {
+      "name": "getRandomAds",
+      "span_kind": "internal"
+    },
+    {
+      "name": "oteldemo.AdService/GetAds",
+      "span_kind": "server"
+    },
+    {
+      "name": "resolve",
+      "span_kind": "client"
+    }
+  ],
+  "error_traces": {
+    "search_result": [
+      {
+        "duration_us": 600049289,
+        "has_errors": true,
+        "root_service": "ad",
+        "root_span_name": "flagd.evaluation.v2.Service/EventStream",
+        "service_count": 2,
+        "services": [
+          "ad",
+          "flagd"
+        ],
+        "span_count": 2,
+        "start_time": "2026-12-21T07:18:57Z",
+        "trace_id": "9403078910ac2789d24881dbbc93dfbe"
+      }
+    ],
+    "details": [
+      {
+        "spans": [
+          {
+            "attributes": {
+              "rpc.grpc.status_code": 4,
+              "rpc.method": "EventStream",
+              "rpc.service": "flagd.evaluation.v2.Service",
+              "rpc.system": "grpc"
+            },
+            "duration_us": 599769666,
+            "events": [
+              {
+                "attributes": {
+                  "message.id": 1,
+                  "message.type": "RECEIVED",
+                  "message.uncompressed_size": 0
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:18:57.781738209Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 1,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 16
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:18:57.781935334Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 2,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:19:17.783022385Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 3,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:19:37.783891339Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 4,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:19:57.786327959Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 5,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:20:17.788709302Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 6,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:20:37.791259464Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 7,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:20:57.792190292Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 8,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:21:17.793385427Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 9,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:21:37.824505672Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 10,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:21:57.829597709Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 11,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:22:17.831662385Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 12,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:22:37.834867589Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 13,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:22:57.836683501Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 14,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:23:17.837404677Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 15,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:23:37.843022339Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 16,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:23:57.843822542Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 17,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:24:17.845144302Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 18,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:24:37.845581047Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 19,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:24:57.848721917Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 20,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:25:17.850381968Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 21,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:25:37.852183839Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 22,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:25:57.852920959Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 23,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:26:17.853337427Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 24,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:26:37.853637755Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 25,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:26:57.852834126Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 26,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:27:17.853269593Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 27,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:27:37.858348339Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 28,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:27:57.859747084Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 29,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:28:17.861284385Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 30,
+                  "message.type": "SENT",
+                  "message.uncompressed_size": 12
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:28:37.86272463Z"
+              }
+            ],
+            "parent_span_id": "5daf3320f0474b8b",
+            "service": "flagd",
+            "span_id": "ab07100495f84009",
+            "span_name": "flagd.evaluation.v2.Service/EventStream",
+            "start_time": "2026-12-21T07:18:57.781712251Z",
+            "status": {
+              "code": "Error",
+              "message": "stream closed due to server-side timeout"
+            },
+            "trace_id": "9403078910ac2789d24881dbbc93dfbe"
+          },
+          {
+            "attributes": {
+              "network.peer.address": "172.18.0.3",
+              "network.peer.port": 8013,
+              "network.type": "ipv4",
+              "rpc.grpc.status_code": 4,
+              "rpc.method": "EventStream",
+              "rpc.service": "flagd.evaluation.v2.Service",
+              "rpc.system": "grpc",
+              "server.address": "flagd",
+              "server.port": 8013
+            },
+            "duration_us": 600049289,
+            "events": [
+              {
+                "attributes": {
+                  "message.id": 1,
+                  "message.type": "SENT"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:18:57.595282084Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 1,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:18:57.810375959Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 2,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:19:17.800253218Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 3,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:19:37.785718018Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 4,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:19:57.789846236Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 5,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:20:17.79051037Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 6,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:20:37.793306671Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 7,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:20:57.809076972Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 8,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:21:17.793613481Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 9,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:21:37.83700274Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 10,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:21:57.835486957Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 11,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:22:17.869566966Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 12,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:22:37.8377276Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 13,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:22:57.836748817Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 14,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:23:17.837174493Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 15,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:23:37.84445846Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 16,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:23:57.845726844Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 17,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:24:17.845775395Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 18,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:24:37.847179863Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 19,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:24:57.847488038Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 20,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:25:17.852414464Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 21,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:25:37.853515432Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 22,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:25:57.858480816Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 23,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:26:17.852567409Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 24,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:26:37.857840043Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 25,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:26:57.857185052Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 26,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:27:17.856516561Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 27,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:27:37.864029153Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 28,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:27:57.859848287Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 29,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:28:17.86065138Z"
+              },
+              {
+                "attributes": {
+                  "message.id": 30,
+                  "message.type": "RECEIVED"
+                },
+                "name": "message",
+                "timestamp": "2026-12-21T07:28:37.865672097Z"
+              }
+            ],
+            "service": "ad",
+            "span_id": "5daf3320f0474b8b",
+            "span_name": "flagd.evaluation.v2.Service/EventStream",
+            "start_time": "2026-12-21T07:18:57.547830542Z",
+            "status": {
+              "code": "Error"
+            },
+            "trace_id": "9403078910ac2789d24881dbbc93dfbe"
+          }
+        ],
+        "total_error_count": 2,
+        "trace_id": "9403078910ac2789d24881dbbc93dfbe"
+      }
+    ]
+  },
+  "business_traces": [
+    {
+      "duration_us": 33746,
+      "has_errors": false,
+      "root_service": "load-generator",
+      "root_span_name": "user_get_ads",
+      "service_count": 4,
+      "services": [
+        "ad",
+        "frontend",
+        "frontend-proxy",
+        "load-generator"
+      ],
+      "span_count": 14,
+      "start_time": "2026-12-21T07:30:14Z",
+      "trace_id": "92bfb7c8b8255be15404e6b5a61e6ee6"
+    },
+    {
+      "duration_us": 160900,
+      "has_errors": false,
+      "root_service": "frontend-web",
+      "root_span_name": "GET",
+      "service_count": 4,
+      "services": [
+        "ad",
+        "frontend",
+        "frontend-proxy",
+        "frontend-web"
+      ],
+      "span_count": 10,
+      "start_time": "2026-12-21T07:30:10Z",
+      "trace_id": "a99dc2c05bd2b795dea13ed5f2f48ab8"
+    },
+    {
+      "duration_us": 111900,
+      "has_errors": false,
+      "root_service": "frontend-web",
+      "root_span_name": "GET",
+      "service_count": 4,
+      "services": [
+        "ad",
+        "frontend",
+        "frontend-proxy",
+        "frontend-web"
+      ],
+      "span_count": 10,
+      "start_time": "2026-12-21T07:30:09Z",
+      "trace_id": "596364c68a2c4c7f531c976dc4752e13"
+    },
+    {
+      "duration_us": 34546,
+      "has_errors": false,
+      "root_service": "load-generator",
+      "root_span_name": "user_get_ads",
+      "service_count": 4,
+      "services": [
+        "ad",
+        "frontend",
+        "frontend-proxy",
+        "load-generator"
+      ],
+      "span_count": 14,
+      "start_time": "2026-12-21T07:30:05Z",
+      "trace_id": "83322d2a91b3cc4303c8633c143a729b"
+    },
+    {
+      "duration_us": 75900,
+      "has_errors": false,
+      "root_service": "frontend-web",
+      "root_span_name": "GET",
+      "service_count": 4,
+      "services": [
+        "ad",
+        "frontend",
+        "frontend-proxy",
+        "frontend-web"
+      ],
+      "span_count": 10,
+      "start_time": "2026-12-21T07:29:57Z",
+      "trace_id": "f2e25af704b1d3911c3a4b0d81256a6d"
+    }
+  ]
+}
